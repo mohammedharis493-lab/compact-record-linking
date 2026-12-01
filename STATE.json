@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "project": "compact-record-linking",
+  "visibility": "public",
+  "phase": "initial_tested_prototype",
+  "verified_date": "2026-12-02",
+  "offline_test": {
+    "command": "py -m unittest discover -s tests -v",
+    "platform": "Windows Python 3.14.7",
+    "test_count": 7,
+    "result": "PASS"
+  },
+  "data_policy": "No client data or model weights committed; synthetic inline tests only.",
+  "deployment": "NOT_DEPLOYED",
+  "weights_fine_tuned": false,
+  "next_action": "Add synthetic invoice-level benchmarks and optional reranker adapter"
+}
