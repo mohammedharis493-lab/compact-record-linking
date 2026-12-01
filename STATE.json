@@ -1,17 +1,30 @@
-{
-  "schema_version": 1,
-  "project": "compact-record-linking",
-  "visibility": "public",
-  "phase": "initial_tested_prototype",
-  "verified_date": "2026-12-02",
-  "offline_test": {
-    "command": "py -m unittest discover -s tests -v",
-    "platform": "Windows Python 3.14.7",
-    "test_count": 7,
-    "result": "PASS"
-  },
-  "data_policy": "No client data or model weights committed; synthetic inline tests only.",
-  "deployment": "NOT_DEPLOYED",
-  "weights_fine_tuned": false,
-  "next_action": "Add synthetic invoice-level benchmarks and optional reranker adapter"
+﻿{
+    "schema_version":  1,
+    "project":  "compact-record-linking",
+    "visibility":  "public",
+    "phase":  "synthetic_smoke_baseline_hold",
+    "verified_date":  "2026-12-02",
+    "offline_test":  {
+                         "command":  "py -m unittest discover -s tests -v",
+                         "platform":  "Windows Python 3.14.7",
+                         "test_count":  7,
+                         "result":  "PASS"
+                     },
+    "data_policy":  "No client data or model weights committed; synthetic inline tests only.",
+    "deployment":  "NOT_DEPLOYED",
+    "weights_fine_tuned":  false,
+    "next_action":  "Fix conflicting nonempty identifiers and widely separated dates conservatively; verify exact matching stage priority and add independent train/validation/test datasets. Smoke labels are provisional policy expectations, not client-verified truth.",
+    "base_commit":  "15391ec",
+    "smoke_benchmark":  {
+                            "passed":  6,
+                            "cases":  8,
+                            "failed":  2,
+                            "command":  "py benchmark_smoke.py",
+                            "failures":  [
+                                             "conflicting_identifiers",
+                                             "different_invoice_dates"
+                                         ],
+                            "status":  "FAIL",
+                            "scope":  "Fictional scenarios; not model accuracy or full reconciliation benchmark"
+                        }
 }

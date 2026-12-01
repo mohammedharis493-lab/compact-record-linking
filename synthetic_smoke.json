@@ -1,0 +1,251 @@
+[
+  {
+    "case": "exact_before_fuzzy",
+    "books": [
+      [
+        "b1",
+        "TEST-A",
+        "Fictional Cedar Tools",
+        "100",
+        "A1",
+        "2025-05-01"
+      ],
+      [
+        "b2",
+        "",
+        "Fictional Cedar Toolz",
+        "100",
+        "",
+        "2025-05-01"
+      ]
+    ],
+    "source": [
+      [
+        "s1",
+        "TEST-A",
+        "Fictional Cedar Tools",
+        "100",
+        "A1",
+        "2025-05-01"
+      ]
+    ],
+    "confirmed": [
+      [
+        "b1",
+        "s1"
+      ]
+    ],
+    "review": []
+  },
+  {
+    "case": "conflicting_identifiers",
+    "books": [
+      [
+        "b1",
+        "TEST-A",
+        "Fictional Blue Pine",
+        "200",
+        "X1",
+        "2025-05-01"
+      ]
+    ],
+    "source": [
+      [
+        "s1",
+        "TEST-B",
+        "Fictional Blue Pine",
+        "200",
+        "X1",
+        "2025-05-01"
+      ]
+    ],
+    "confirmed": [],
+    "review": []
+  },
+  {
+    "case": "ambiguous_duplicate",
+    "books": [
+      [
+        "b1",
+        "TEST-A",
+        "Fictional Maple",
+        "300",
+        "X2",
+        "2025-06-01"
+      ]
+    ],
+    "source": [
+      [
+        "s1",
+        "TEST-A",
+        "Fictional Maple",
+        "300",
+        "X2",
+        "2025-06-01"
+      ],
+      [
+        "s2",
+        "TEST-A",
+        "Fictional Maple",
+        "300",
+        "X2",
+        "2025-06-01"
+      ]
+    ],
+    "confirmed": [],
+    "review": []
+  },
+  {
+    "case": "abbreviation_review",
+    "books": [
+      [
+        "b1",
+        "",
+        "Fictional Silver Oak Electricals",
+        "400",
+        "X3",
+        "2025-06-01"
+      ]
+    ],
+    "source": [
+      [
+        "s1",
+        "",
+        "Fictional Silver Oak Elec",
+        "400",
+        "X3",
+        "2025-06-01"
+      ],
+      [
+        "s2",
+        "",
+        "Fictional Silver Lake Electricals",
+        "400",
+        "X4",
+        "2025-06-01"
+      ]
+    ],
+    "confirmed": [],
+    "review": [
+      [
+        "b1",
+        "s1"
+      ]
+    ]
+  },
+  {
+    "case": "amount_difference",
+    "books": [
+      [
+        "b1",
+        "TEST-A",
+        "Fictional Elm",
+        "500.01",
+        "X5",
+        "2025-07-01"
+      ]
+    ],
+    "source": [
+      [
+        "s1",
+        "TEST-A",
+        "Fictional Elm",
+        "500.00",
+        "X5",
+        "2025-07-01"
+      ]
+    ],
+    "confirmed": [],
+    "review": [
+      [
+        "b1",
+        "s1"
+      ]
+    ]
+  },
+  {
+    "case": "different_invoice_dates",
+    "books": [
+      [
+        "b1",
+        "TEST-A",
+        "Fictional Ash",
+        "600",
+        "X6",
+        "2025-04-01"
+      ]
+    ],
+    "source": [
+      [
+        "s1",
+        "TEST-A",
+        "Fictional Ash",
+        "600",
+        "X6",
+        "2025-11-01"
+      ]
+    ],
+    "confirmed": [],
+    "review": [
+      [
+        "b1",
+        "s1"
+      ]
+    ]
+  },
+  {
+    "case": "exact_name_missing_identifier",
+    "books": [
+      [
+        "b1",
+        "",
+        "Fictional Birch",
+        "700",
+        "X7",
+        "2025-07-01"
+      ]
+    ],
+    "source": [
+      [
+        "s1",
+        "TEST-B",
+        "Fictional Birch",
+        "700",
+        "X7",
+        "2025-07-01"
+      ]
+    ],
+    "confirmed": [
+      [
+        "b1",
+        "s1"
+      ]
+    ],
+    "review": []
+  },
+  {
+    "case": "unrelated_name",
+    "books": [
+      [
+        "b1",
+        "",
+        "Fictional Quartz",
+        "800",
+        "X8",
+        "2025-07-01"
+      ]
+    ],
+    "source": [
+      [
+        "s1",
+        "",
+        "Fictional River",
+        "900",
+        "X9",
+        "2025-07-01"
+      ]
+    ],
+    "confirmed": [],
+    "review": []
+  }
+]
